@@ -1,0 +1,7 @@
+total 6
+drwxr-xr-x 1 Andre 197609  0 Dec 15 18:14 ./
+drwxr-xr-x 1 Andre 197609  0 Dec 14 21:21 ../
+-rw-r--r-- 1 Andre 197609 52 Dec 14 21:30 .env.example
+-rw-r--r-- 1 Andre 197609  0 Dec 15 18:15 evidencia-permisos.txt
+-r--r--r-- 1 Andre 197609 34 Dec 14 21:32 llave-ec2.pem
+drwxr-xr-x 1 Andre 197609  0 Dec 15 18:11 logs/
