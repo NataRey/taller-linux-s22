@@ -1,0 +1,8 @@
+total 5
+drwxr-xr-x 1 jhbim 197609  0 Dec 14 22:02 ./
+drwxr-xr-x 1 jhbim 197609  0 Dec 14 21:58 ../
+-rw-r--r-- 1 jhbim 197609 50 Dec 14 22:00 .env.example
+-rw-r--r-- 1 jhbim 197609  0 Dec 14 22:02 evidencia-permisos.txt
+-r--r--r-- 1 jhbim 197609  0 Dec 14 22:01 llave-ec2.pem
+drwxr-xr-x 1 jhbim 197609  0 Dec 14 21:58 logs/
+drwxr-xr-x 1 jhbim 197609  0 Dec 14 21:58 respaldo-temp/
