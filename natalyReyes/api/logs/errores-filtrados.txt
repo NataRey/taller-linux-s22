@@ -1,0 +1,2 @@
+[2026-12-14 14:02] ERROR: Fallo de conexion con MongoDB
+[2026-12-14 14:08] ERROR: Token JWT invalido o expirado

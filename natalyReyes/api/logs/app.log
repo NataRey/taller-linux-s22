@@ -1,0 +1,4 @@
+[2026-12-14 14:00] INFO: Servidor Node iniciado en puerto 3000
+[2026-12-14 14:02] ERROR: Fallo de conexion con MongoDB
+[2026-12-14 14:05] INFO: Reintento de conexion exitoso
+[2026-12-14 14:08] ERROR: Token JWT invalido o expirado
