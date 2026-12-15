@@ -1,0 +1,8 @@
+total 6
+drwxr-xr-x 1 nrodr 197609  0 Dec 14 21:30 ./
+drwxr-xr-x 1 nrodr 197609  0 Dec 14 21:28 ../
+-rw-r--r-- 1 nrodr 197609 54 Dec 14 21:29 .env.example
+-rw-r--r-- 1 nrodr 197609  0 Dec 14 21:30 evidencia-permisos.txt
+-r--r--r-- 1 nrodr 197609 77 Dec 14 21:30 llave-ec2.pem
+drwxr-xr-x 1 nrodr 197609  0 Dec 14 21:28 logs/
+drwxr-xr-x 1 nrodr 197609  0 Dec 14 21:28 respaldo-temp/

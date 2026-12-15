@@ -1,0 +1,5 @@
+2026-12-14 10:00:01 INFO Servidor iniciado en el puerto 3000
+2026-12-14 10:00:05 INFO Conexion a la base de datos exitosa
+2026-12-14 10:05:12 ERROR Fallo al conectar con el servicio de pagos
+2026-12-14 10:07:30 INFO Peticion GET /productos completada
+2026-12-14 10:10:44 ERROR Timeout en la peticion POST /usuarios
