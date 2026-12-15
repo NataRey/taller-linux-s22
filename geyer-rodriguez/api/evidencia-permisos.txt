@@ -1,0 +1,8 @@
+total 6
+drwxr-xr-x 1 geyer 197611  0 Dec 14 21:30 ./
+drwxr-xr-x 1 geyer 197611  0 Dec 14 21:16 ../
+-rw-r--r-- 1 geyer 197611 52 Dec 14 21:26 .env.example
+-rw-r--r-- 1 geyer 197611  0 Dec 14 21:30 evidencia-permisos.txt
+-r--r--r-- 1 geyer 197611 95 Dec 14 21:28 llave-ec2.pem
+drwxr-xr-x 1 geyer 197611  0 Dec 14 21:16 logs/
+drwxr-xr-x 1 geyer 197611  0 Dec 14 21:16 respaldo-temp/

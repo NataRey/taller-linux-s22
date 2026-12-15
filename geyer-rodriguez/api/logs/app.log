@@ -1,0 +1,5 @@
+[INFO] Servidor iniciado en el puerto 3000
+[INFO] Conexion a la base de datos exitosa
+[ERROR] No se pudo cargar el archivo de configuracion
+[INFO] Peticion recibida en la ruta /api/usuarios
+[ERROR] Tiempo de espera agotado en la conexion

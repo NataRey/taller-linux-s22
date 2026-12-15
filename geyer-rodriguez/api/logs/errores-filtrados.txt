@@ -1,0 +1,2 @@
+[ERROR] No se pudo cargar el archivo de configuracion
+[ERROR] Tiempo de espera agotado en la conexion
