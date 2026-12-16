@@ -1,0 +1,7 @@
+total 3
+drwxr-xr-x 1 CERTIFICACIÓN 197121   0 Dec 16 14:46 ./
+drwxr-xr-x 1 CERTIFICACIÓN 197121   0 Dec 16 14:45 ../
+-rw-r--r-- 1 CERTIFICACIÓN 197121  53 Dec 16 14:45 .env.example
+-rw-r--r-- 1 CERTIFICACIÓN 197121 450 Dec 16 14:46 evidencia-permisos.txt
+-r-------- 1 CERTIFICACIÓN 197121 160 Dec 16 14:45 llave-ec2.pem
+drwxr-xr-x 1 CERTIFICACIÓN 197121   0 Dec 16 14:46 logs/
