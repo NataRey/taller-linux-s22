@@ -1,0 +1,5 @@
+2026-12-16 08:00:01 INFO  Servidor iniciado en puerto 3000
+2026-12-16 08:05:12 INFO  Conexión a base de datos establecida
+2026-12-16 08:15:44 ERROR Fallo de autenticación con AWS EC2
+2026-12-16 08:22:10 ERROR Tiempo de espera agotado en la API externa
+2026-12-16 08:30:00 INFO  Respaldo programado completado

@@ -1,0 +1,2 @@
+2026-12-16 08:15:44 ERROR Fallo de autenticación con AWS EC2
+2026-12-16 08:22:10 ERROR Tiempo de espera agotado en la API externa
