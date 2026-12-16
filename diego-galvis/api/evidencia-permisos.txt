@@ -1,0 +1,8 @@
+total 9
+drwxr-xr-x 1 Lenovo 197121  0 Dec 14 21:41 ./
+drwxr-xr-x 1 Lenovo 197121  0 Dec 14 21:12 ../
+-rw-r--r-- 1 Lenovo 197121 42 Dec 14 21:27 .env.example
+-rw-r--r-- 1 Lenovo 197121  0 Dec 14 21:41 evidencia-permisos.txt
+-r--r--r-- 1 Lenovo 197121  0 Dec 14 21:31 llave-ec2.pem
+drwxr-xr-x 1 Lenovo 197121  0 Dec 14 21:13 logs/
+drwxr-xr-x 1 Lenovo 197121  0 Dec 14 21:13 respaldo-temp/

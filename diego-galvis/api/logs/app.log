@@ -1,0 +1,5 @@
+INFO: Servidor iniciado correctamente
+INFO: Directorio .env creado correctamente
+ERROR: El servidor falló al conectar
+ERROR: El usuario no validose encuentra en la base de datos
+

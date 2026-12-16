@@ -1,0 +1,2 @@
+ERROR: El servidor falló al conectar
+ERROR: El usuario no validose encuentra en la base de datos
