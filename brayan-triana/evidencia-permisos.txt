@@ -1,0 +1,7 @@
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 18:00 ./
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:51 ../
+-rw-r--r-- 1 CubicMc 197121  50 Dec 18 17:54 .env.example
+-rw-r--r-- 1 CubicMc 197121   0 Dec 18 18:00 evidencia-permisos.txt
+-rw-r--r-- 1 CubicMc 197121 282 Dec 18 17:59 llave-ec2.pem
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:52 logs/
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:52 respaldo-temp/

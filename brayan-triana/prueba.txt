@@ -1,0 +1,258 @@
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (main)
+$ git checkout -b brayan
+Switched to a new branch 'brayan'
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ git pull origin main
+From https://github.com/NataRey/taller-linux-s22
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ ls -la
+total 13
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:39 ./
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:38 ../
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:39 .git/
+-rw-r--r-- 1 CubicMc 197121 20 Dec 18 16:38 README.md
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:38 andres-cortes/
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:38 andres-rodriguez/
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:40 brayan-triana/
+drwxr-xr-x 1 CubicMc 197121  0 Dec 18 16:38 over-orejuela/
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ cd brayan-triana
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd web
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/web (brayan)
+$ touch text.txt
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/web (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cat README.md
+cat: README.md: No such file or directory
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ cat README.md
+# taller-linux-s22
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ cd brayan-triana
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd web
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/web (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ nano README.md
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ cd brayan-triana
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ touch prueba.text
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cp prueba.text prueba.text.backup
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ mv prueba.text prueba.txt
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ mv prueba.text.backup prueba.txt.backup
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ rm prueba.txt.backup
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ undo
+bash: undo: command not found
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ ^C
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ mkdir api
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ mkdir web
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd api
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ mkdir logs
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ mkdir respaldo-temp
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ touch .env.example
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ nano .env.example
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cat .env.example
+OWNER = Brayan
+PORT = 3000
+NODE_ENV = production
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ mkdir llave-ec2.pem
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ nano llave-ec2.pem
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cat llave-ec2.pem
+cat: llave-ec2.pem: Is a directory
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ touch llave-ec2.pem
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ rm llave-ec2.pem
+rm: cannot remove 'llave-ec2.pem': Is a directory
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ rm llave-ec2.pem^C
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ rm -r llave-ec2.pem
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ touch llave-ec2.pem
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ nano llave-ec2.pem
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cat llave-ec2.pem
+------ creo que esto era un sha 256 xddd ----
+porque cuando estaba haciendo un servidor c2 para hackear
+usaba esto como llave para transmitir la telemetria y evitar que me hicieran
+reverse-shell, pero bueno espero no lean esto porque se aburren
+------------fin del sha256---------
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ touch evidencia-permisos.txt
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ ls api
+ls: cannot access 'api': No such file or directory
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ ls api
+evidencia-permisos.txt  llave-ec2.pem  logs/  respaldo-temp/
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ ls -la api
+total 10
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 18:00 ./
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:51 ../
+-rw-r--r-- 1 CubicMc 197121  50 Dec 18 17:54 .env.example
+-rw-r--r-- 1 CubicMc 197121   0 Dec 18 18:00 evidencia-permisos.txt
+-rw-r--r-- 1 CubicMc 197121 282 Dec 18 17:59 llave-ec2.pem
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:52 logs/
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:52 respaldo-temp/
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ ^C
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ nano evidencia-permisos.txt
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cat evidencia-permisos.txt
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 18:00 ./
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:51 ../
+-rw-r--r-- 1 CubicMc 197121  50 Dec 18 17:54 .env.example
+-rw-r--r-- 1 CubicMc 197121   0 Dec 18 18:00 evidencia-permisos.txt
+-rw-r--r-- 1 CubicMc 197121 282 Dec 18 17:59 llave-ec2.pem
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:52 logs/
+drwxr-xr-x 1 CubicMc 197121   0 Dec 18 17:52 respaldo-temp/
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd api
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cd logs
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ touch app.log
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ nano app.log
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ touuch errores-filtrados.log
+bash: touuch: command not found
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ touch errores-filtrados.log
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ nano errores-filtrador.log
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ cat errores-filtrados.log
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ cat errores-filtrador.log
+ERROR Fallo de conexion a la base de datos
+ERROR Tiempo de respuesta agotado
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ rm errores-filtrados.log
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api/logs (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ whoami
+CubicMc
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ pwd
+/c/Users/CubicMc/Desktop/githubL/taller-linux-s22/brayan-triana/api
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cp .env.example /c/Users/CubicMc/Desktop/githubL/taller-linux-s22/brayan-triana/web/.env.production
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ rm -r respaldo-temp
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana/api (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22/brayan-triana (brayan)
+$ cd ..
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ git add brayan-triana
+warning: in the working copy of 'brayan-triana/api/.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'brayan-triana/api/llave-ec2.pem', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'brayan-triana/api/logs/app.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'brayan-triana/api/logs/errores-filtrador.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'brayan-triana/evidencia-permisos.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'brayan-triana/web/.env.production', LF will be replaced by CRLF the next time Git touches it
+
+CubicMc@DESKTOP-OLNAKTO MINGW64 ~/Desktop/githubL/taller-linux-s22 (brayan)
+$ git commit -m "tarea completada"
