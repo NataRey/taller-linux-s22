@@ -1,0 +1,8 @@
+total 6
+drwxr-xr-x 1 EXLEYDER GALLEGO 197121  0 Dec 18 14:31 ./
+drwxr-xr-x 1 EXLEYDER GALLEGO 197121  0 Dec 18 14:23 ../
+-rw-r--r-- 1 EXLEYDER GALLEGO 197121 52 Dec 18 14:28 .env.example
+-rw-r--r-- 1 EXLEYDER GALLEGO 197121  0 Dec 18 14:31 evidencia-permisos.txt
+-r--r--r-- 1 EXLEYDER GALLEGO 197121 11 Dec 18 14:30 llave-ec2.pem
+drwxr-xr-x 1 EXLEYDER GALLEGO 197121  0 Dec 18 14:23 logs/
+drwxr-xr-x 1 EXLEYDER GALLEGO 197121  0 Dec 18 14:23 respaldo-temp/
