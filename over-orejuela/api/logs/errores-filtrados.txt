@@ -1,0 +1,2 @@
+[2026-12-18 14:05:42] ERROR: Timeout al intentar conectar con el servicio de autenticacion
+[2026-12-18 14:08:49] ERROR: Fallo critico en el pool de conexiones (ECONNREFUSED)
